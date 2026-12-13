@@ -1,0 +1,26 @@
+# prompt-diff-core
+
+Check saved model outputs locally with Python 3.12+, no runtime dependencies or network calls. MIT licensed. From this checkout:
+
+```sh
+printf '%s\n' '{"type":"object","properties":{"priority":{"type":"integer","minimum":1}},"required":["priority"],"additionalProperties":false}' > schema.json
+printf '%s\n' '{"priority":1}' '{"priority":0}' > samples.jsonl
+python -m prompt_diff_core schema.json samples.jsonl  # FAIL: 1/2 valid, exit 1
+# Optional console installation in an active virtual environment:
+python -m pip install .
+prompt-diff-core schema.json samples.jsonl
+```
+
+`from prompt_diff_core import validate` then `validate(value, schema)` with decoded JSON returns a list of violations (empty is success); malformed contracts raise ValueError. Test with `python -m pip install pytest && python -m pytest -q`.
+
+## Contract reference
+This is a strict **subset**, not a complete JSON Schema implementation. Use trusted contracts; Python regexes have no time limit. Every node needs one `type`: object, array, string, number, integer, boolean or null. Optional `enum` uses structural JSON equality (booleans distinct from numbers). `title` and `description` are ignored. Unknown keywords such as `$ref`, `format`, `oneOf` or `$schema` are errors, not silent passes.
+
+- Object: `properties`, `required` (declared names only), boolean `additionalProperties` (**defaults false**, unlike standard JSON Schema).
+- Array: one mandatory `items` schema; optional `minItems` / `maxItems`.
+- String: `pattern` (Python re.search; anchor for whole strings), `minLength` / `maxLength` in code points.
+- Numbers: inclusive `minimum` / `maximum`; integral floats count as integers. Uses Python floats, not exact decimal arithmetic.
+
+UTF-8 `.jsonl` means one value per nonblank line; other extensions mean one JSON value, even an array. Duplicate JSON keys, nonfinite numbers and empty streams are errors. Diagnostics start at `$` with slash paths (`~0` for tilde, `~1` for slash). Inputs must fit in memory. Exit 0 pass, 1 violations, 2 usage, file or input errors.
+
+[RannyX tools](https://rxlee123.github.io/) · [Complete Suite — $39](https://rxlee3.gumroad.com/l/qklfjg)
