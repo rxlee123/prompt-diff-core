@@ -23,4 +23,8 @@ This is a strict **subset**, not a complete JSON Schema implementation. Use trus
 
 UTF-8 `.jsonl` means one value per nonblank line; other extensions mean one JSON value, even an array. Duplicate JSON keys, nonfinite numbers and empty streams are errors. Diagnostics start at `$` with slash paths (`~0` for tilde, `~1` for slash). Inputs must fit in memory. Exit 0 pass, 1 violations, 2 usage, file or input errors.
 
+## Engineering Guide
+
+[Catch structured-output regressions across prompt versions in CI](docs/guides/prompt-diff-structured-output-ci.md) · [Run the example](https://gist.github.com/rxlee123/24abad096a56dc90cf65575911dace48)
+
 [RannyX tools](https://rxlee123.github.io/) · [Complete Suite — $39](https://rxlee3.gumroad.com/l/qklfjg)
