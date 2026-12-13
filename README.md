@@ -28,3 +28,9 @@ UTF-8 `.jsonl` means one value per nonblank line; other extensions mean one JSON
 [Catch structured-output regressions across prompt versions in CI](docs/guides/prompt-diff-structured-output-ci.md) · [Run the example](https://gist.github.com/rxlee123/24abad096a56dc90cf65575911dace48)
 
 [RannyX tools](https://rxlee123.github.io/) · [Complete Suite — $39](https://rxlee3.gumroad.com/l/qklfjg)
+
+## Try it without installing anything
+
+Try the same checks in your browser with the free [Prompt & JSON Schema Diff Sandbox](https://rxlee123.github.io/tools/prompt-diff-sandbox.html) page — no install, no upload, no account. It loads a local fixture you can edit and copies a ready-to-paste CI gate when you are done.
+
+[Free browser tool](https://rxlee123.github.io/tools/prompt-diff-sandbox.html) · [All free tools](https://rxlee123.github.io/tools/) · [Fixed-scope RannyX Engineering Studio services](https://rxlee123.github.io/#services)
