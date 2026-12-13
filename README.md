@@ -1,5 +1,7 @@
 # prompt-diff-core
 
+[![CI](https://github.com/rxlee123/prompt-diff-core/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rxlee123/prompt-diff-core/actions/workflows/ci.yml)
+
 Check saved model outputs locally with Python 3.12+, no runtime dependencies or network calls. MIT licensed. From this checkout:
 
 ```sh
