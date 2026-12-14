@@ -33,6 +33,8 @@ UTF-8 `.jsonl` means one value per nonblank line; other extensions mean one JSON
 
 ## Try it without installing anything
 
+Compare two prompts and spot missing variables in the free offline [LLM Prompt Diff & Regression Checker](https://rxlee123.github.io/tools/prompt-diff-checker.html).
+
 Use [`prompt-diff-mcp-server`](https://github.com/rxlee123/prompt-diff-mcp-server) in your MCP client. [Official MCP Registry](https://registry.modelcontextprotocol.io/) ID: `io.github.rxlee123/prompt-diff-mcp-server`.
 
 Try the same checks in your browser with the free [Prompt & JSON Schema Diff Sandbox](https://rxlee123.github.io/tools/prompt-diff-sandbox.html) page — no install, no upload, no account. It loads a local fixture you can edit and copies a ready-to-paste CI gate when you are done.
