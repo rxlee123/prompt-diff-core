@@ -29,7 +29,9 @@ UTF-8 `.jsonl` means one value per nonblank line; other extensions mean one JSON
 
 [Catch structured-output regressions across prompt versions in CI](docs/guides/prompt-diff-structured-output-ci.md) · [Run the example](https://gist.github.com/rxlee123/24abad096a56dc90cf65575911dace48)
 
-[RannyX tools](https://rxlee123.github.io/) · [Complete Suite — $39](https://rxlee3.gumroad.com/l/qklfjg)
+[RannyX tools](https://rxlee123.github.io/) · [5-in-1 Suite — $39](https://rxlee3.gumroad.com/l/qklfjg)
+
+To catch changed answers even when both outputs pass validation, compare saved runs by case ID with the [PromptDiff Pro Kit — $19](https://rxlee3.gumroad.com/l/xeobr). The [7-in-1 All-Access Suite — $49](https://rxlee3.gumroad.com/l/memccg) includes PromptDiff, AgentTrace and the five original kits.
 
 ## Try it without installing anything
 
