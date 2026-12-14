@@ -35,6 +35,8 @@ To catch changed answers even when both outputs pass validation, compare saved r
 
 ## Try it without installing anything
 
+Check a schema for unsupported keywords with the [Structured Output Schema Checker](https://rxlee123.github.io/tools/structured-output-schema-checker.html) or run [`json_schema_compat_lint.py`](https://gist.github.com/rxlee123/b2b9a0dd19c0bb231c006f6e4efb915e) locally.
+
 Compare two prompts and spot missing variables in the free offline [LLM Prompt Diff & Regression Checker](https://rxlee123.github.io/tools/prompt-diff-checker.html).
 
 Use [`prompt-diff-mcp-server`](https://github.com/rxlee123/prompt-diff-mcp-server) in your MCP client. [Official MCP Registry](https://registry.modelcontextprotocol.io/) ID: `io.github.rxlee123/prompt-diff-mcp-server`.
